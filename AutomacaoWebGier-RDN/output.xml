@@ -1,0 +1,1828 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.0.2 (Python 3.11.3 on win32)" generated="20230829 10:40:05.552" rpa="false" schemaversion="3">
+<suite id="s1" name="TesteDeVersaoNegativo" source="c:\Users\sheila.miranda\Documents\GitHub\robot-framework-gier\AutomacaoWebGier-RDN\AutomacaoWebGier-RDN\3-TestesFluxoBasico\TesteDeVersaoNegativo.robot">
+<test id="s1-t1" name="Cenário 03: Cadastro de Pessoa - Escola" line="148">
+<kw name="Abrir o navegador" library="1-Principal" type="SETUP">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>url=https://www.google.com/</arg>
+<arg>browser=chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20230829 10:40:06.578" level="INFO">Opening browser 'chrome' to base url 'https://www.google.com/'.</msg>
+<status status="PASS" starttime="20230829 10:40:06.577" endtime="20230829 10:40:09.296"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20230829 10:40:09.297" endtime="20230829 10:40:09.438"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:06.577" endtime="20230829 10:40:09.438"/>
+</kw>
+<kw name="Acessar o ambiente &quot;https://ribeiraodasneveshomolog.gier.com.br/&quot;" library="1-Principal" sourcename="Acessar o ambiente &quot;${url}&quot;">
+<kw name="Go To" library="SeleniumLibrary">
+<arg>${url}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<msg timestamp="20230829 10:40:09.440" level="INFO">Opening url 'https://ribeiraodasneveshomolog.gier.com.br/'</msg>
+<status status="PASS" starttime="20230829 10:40:09.440" endtime="20230829 10:40:10.945"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:09.439" endtime="20230829 10:40:10.946"/>
+</kw>
+<kw name="Entrar com as credenciais &quot;08888481613&quot; e &quot;Ron170297&quot;" library="1-Principal" sourcename="Entrar com as credenciais &quot;${login}&quot; e &quot;${senha}&quot;">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${tituloLogin}</arg>
+<arg>timeout=30</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:10.947" endtime="20230829 10:40:11.005"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${campoLogin}</arg>
+<arg>${login}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:40:11.006" level="INFO">Typing text '08888481613' into text field 'txtLogin'.</msg>
+<status status="PASS" starttime="20230829 10:40:11.005" endtime="20230829 10:40:11.112"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${campoSenha}</arg>
+<arg>${senha}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:40:11.114" level="INFO">Typing text 'Ron170297' into text field 'txtSenha1'.</msg>
+<status status="PASS" starttime="20230829 10:40:11.113" endtime="20230829 10:40:11.327"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>${botaoLogin}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20230829 10:40:11.334" level="INFO">Clicking button 'btnAcessar'.</msg>
+<status status="PASS" starttime="20230829 10:40:11.331" endtime="20230829 10:40:13.506"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:10.947" endtime="20230829 10:40:13.506"/>
+</kw>
+<kw name="Verificar se aparece o texto &quot;Estrutura&quot;" library="1-Principal" sourcename="Verificar se aparece o texto &quot;${texto}&quot;">
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>${texto}</arg>
+<arg>20</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" starttime="20230829 10:40:13.508" endtime="20230829 10:40:13.529"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:13.507" endtime="20230829 10:40:13.530"/>
+</kw>
+<kw name="Pesquisar &quot;EM HUGO AUGUSTO GUIMARAES&quot; e selecionar o primeiro resultado" library="1-Principal" sourcename="Pesquisar &quot;${pesquisaEstrutura}&quot; e selecionar o primeiro resultado">
+<kw name="Set Test Variable" library="BuiltIn">
+<arg>${pesquisaEstrutura}</arg>
+<doc>Makes a variable available everywhere within the scope of the current test.</doc>
+<msg timestamp="20230829 10:40:13.538" level="INFO">${pesquisaEstrutura} = EM HUGO AUGUSTO GUIMARAES</msg>
+<status status="PASS" starttime="20230829 10:40:13.538" endtime="20230829 10:40:13.539"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${campoPesquisaEstrutura}</arg>
+<arg>${pesquisaEstrutura}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:40:13.542" level="INFO">Typing text 'EM HUGO AUGUSTO GUIMARAES' into text field '//input[contains(@class,'textBuscaEstrutura')]'.</msg>
+<status status="PASS" starttime="20230829 10:40:13.539" endtime="20230829 10:40:13.774"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${primeiroResultadoEstrutura}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20230829 10:40:13.775" level="INFO">Clicking element '//html[1]/body[1]/form[1]/div[3]/div[1]/div[1]/div[3]/div[1]/div[2]/div[2]/table[1]/tbody[1]/tr[1]/td[1]'.</msg>
+<status status="PASS" starttime="20230829 10:40:13.774" endtime="20230829 10:40:13.835"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:13.534" endtime="20230829 10:40:13.836"/>
+</kw>
+<kw name="Entrar no módulo &quot;Gestão Escolar&quot;" library="1-Principal" sourcename="Entrar no módulo &quot;${nomeModulo}&quot;">
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${nomeEixoNaoExiste}</var>
+<arg>Variable Should Not Exist</arg>
+<arg>${nomeEixo}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Variable Should Not Exist" library="BuiltIn">
+<arg>${nomeEixo}</arg>
+<doc>Fails if the given variable exists within the current scope.</doc>
+<status status="PASS" starttime="20230829 10:40:13.838" endtime="20230829 10:40:13.841"/>
+</kw>
+<msg timestamp="20230829 10:40:13.841" level="INFO">${nomeEixoNaoExiste} = True</msg>
+<status status="PASS" starttime="20230829 10:40:13.837" endtime="20230829 10:40:13.841"/>
+</kw>
+<if>
+<branch type="IF" condition="${nomeEixoNaoExiste}">
+<kw name="Set Variable" library="BuiltIn">
+<var>${nomeEixo}</var>
+<arg>Operação</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<msg timestamp="20230829 10:40:13.844" level="INFO">${nomeEixo} = Operação</msg>
+<status status="PASS" starttime="20230829 10:40:13.843" endtime="20230829 10:40:13.844"/>
+</kw>
+<kw name="Set Test Variable" library="BuiltIn">
+<arg>${nomeEixo}</arg>
+<doc>Makes a variable available everywhere within the scope of the current test.</doc>
+<msg timestamp="20230829 10:40:13.847" level="INFO">${nomeEixo} = Operação</msg>
+<status status="PASS" starttime="20230829 10:40:13.846" endtime="20230829 10:40:13.847"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:13.842" endtime="20230829 10:40:13.847"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:13.842" endtime="20230829 10:40:13.847"/>
+</if>
+<if>
+<branch type="IF" condition="'${pesquisaEstrutura}' == 'SECRETARIA' and '${nomeEixo}' == 'Operação' and '${nomeModulo}' == 'Gestão'">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult = document.evaluate("(//span[contains(.,'Gestão')])[2]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:13.850" endtime="20230829 10:40:13.851"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult.singleNodeValue.click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:13.852" endtime="20230829 10:40:13.852"/>
+</kw>
+<status status="NOT RUN" starttime="20230829 10:40:13.847" endtime="20230829 10:40:13.852"/>
+</branch>
+<branch type="ELSE IF" condition="'${pesquisaEstrutura}' == 'SECRETARIA' and '${nomeEixo}' == 'Configuração' and '${nomeModulo}' == 'Gestão'">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult = document.evaluate("(//span[contains(.,'Gestão')])[2]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:13.853" endtime="20230829 10:40:13.854"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult.singleNodeValue.click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:13.854" endtime="20230829 10:40:13.855"/>
+</kw>
+<status status="NOT RUN" starttime="20230829 10:40:13.852" endtime="20230829 10:40:13.855"/>
+</branch>
+<branch type="ELSE IF" condition="'${pesquisaEstrutura}' == 'SECRETARIA' and '${nomeModulo}' == 'Gestão'">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult = document.evaluate("(//span[contains(.,'Gestão')])[2]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:13.856" endtime="20230829 10:40:13.856"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult.singleNodeValue.click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:13.857" endtime="20230829 10:40:13.857"/>
+</kw>
+<status status="NOT RUN" starttime="20230829 10:40:13.855" endtime="20230829 10:40:13.858"/>
+</branch>
+<branch type="ELSE IF" condition="'${nomeModulo}' == 'Gestão'">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult = document.evaluate("(//span[contains(.,'Gestão')])[7]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:13.858" endtime="20230829 10:40:13.858"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult.singleNodeValue.click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:13.858" endtime="20230829 10:40:13.858"/>
+</kw>
+<status status="NOT RUN" starttime="20230829 10:40:13.858" endtime="20230829 10:40:13.859"/>
+</branch>
+<branch type="ELSE">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult = document.evaluate("//span[contains(.,'${nomeModulo}')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:13.859" level="INFO">Executing JavaScript:
+xPathResult = document.evaluate("//span[contains(.,'Gestão Escolar')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:13.859" endtime="20230829 10:40:22.763"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult.singleNodeValue.click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:22.767" level="INFO">Executing JavaScript:
+xPathResult.singleNodeValue.click()
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:22.763" endtime="20230829 10:40:22.844"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:13.859" endtime="20230829 10:40:22.844"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:13.847" endtime="20230829 10:40:22.844"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:13.836" endtime="20230829 10:40:22.844"/>
+</kw>
+<kw name="Entrar na funcionalidade &quot;Pessoa&quot;" library="1-Principal" sourcename="Entrar na funcionalidade &quot;${funcionalidade}&quot;">
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${nomeEscolaPortal}</var>
+<arg>cphHeader_lblEstrutura</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20230829 10:40:22.904" level="INFO">${nomeEscolaPortal} = EM HUGO AUGUSTO GUIMARAES</msg>
+<status status="PASS" starttime="20230829 10:40:22.847" endtime="20230829 10:40:22.905"/>
+</kw>
+<kw name="Set Test Variable" library="BuiltIn">
+<arg>${nomeEscolaPortal}</arg>
+<doc>Makes a variable available everywhere within the scope of the current test.</doc>
+<msg timestamp="20230829 10:40:22.906" level="INFO">${nomeEscolaPortal} = EM HUGO AUGUSTO GUIMARAES</msg>
+<status status="PASS" starttime="20230829 10:40:22.905" endtime="20230829 10:40:22.906"/>
+</kw>
+<if>
+<branch type="IF" condition="'${funcionalidade}' == 'Processo de Demandas'">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult = document.evaluate("//span[@title='Processo de Demandas']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:22.907" endtime="20230829 10:40:22.907"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult.singleNodeValue.click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:22.907" endtime="20230829 10:40:22.908"/>
+</kw>
+<status status="NOT RUN" starttime="20230829 10:40:22.906" endtime="20230829 10:40:22.908"/>
+</branch>
+<branch type="ELSE IF" condition="'${funcionalidade}' == 'Viagens'">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult = document.evaluate("(//div[@class='left formataNome'][contains(.,'Viagens')])[2]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:22.909" endtime="20230829 10:40:22.909"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult.singleNodeValue.click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:40:22.909" endtime="20230829 10:40:22.909"/>
+</kw>
+<status status="NOT RUN" starttime="20230829 10:40:22.908" endtime="20230829 10:40:22.909"/>
+</branch>
+<branch type="ELSE">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult = document.evaluate("//span[contains(@title,'${funcionalidade}')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:22.911" level="INFO">Executing JavaScript:
+xPathResult = document.evaluate("//span[contains(@title,'Pessoa')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:22.910" endtime="20230829 10:40:22.922"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult.singleNodeValue.click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:22.923" level="INFO">Executing JavaScript:
+xPathResult.singleNodeValue.click()
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:22.922" endtime="20230829 10:40:25.964"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:22.910" endtime="20230829 10:40:25.965"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:22.906" endtime="20230829 10:40:25.967"/>
+</if>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:25.971" endtime="20230829 10:40:26.008"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:25.968" endtime="20230829 10:40:26.009"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:22.846" endtime="20230829 10:40:26.009"/>
+</kw>
+<kw name="Clicar em Cadastrar" library="1-Principal">
+<for flavor="IN">
+<var>${botaoCadastrar}</var>
+<value>@{botoesCadastrar}</value>
+<iter>
+<var name="${botaoCadastrar}">cphContent_btnCad</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoCadastrar}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoCadastrar}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:26.011" endtime="20230829 10:40:26.044"/>
+</kw>
+<msg timestamp="20230829 10:40:26.044" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:26.010" endtime="20230829 10:40:26.044"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoCadastrar}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:26.046" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_btnCad").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:26.045" endtime="20230829 10:40:26.076"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:26.077" endtime="20230829 10:40:31.292"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:26.077" endtime="20230829 10:40:31.292"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:31.293" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:31.293" endtime="20230829 10:40:31.293"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:26.045" endtime="20230829 10:40:31.293"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:26.045" endtime="20230829 10:40:31.293"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:26.010" endtime="20230829 10:40:31.293"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:26.010" endtime="20230829 10:40:31.293"/>
+</for>
+<status status="PASS" starttime="20230829 10:40:26.009" endtime="20230829 10:40:31.294"/>
+</kw>
+<kw name="Clicar em Salvar" library="1-Principal">
+<for flavor="IN">
+<var>${botaoSalvar}</var>
+<value>@{botoesSalvar}</value>
+<iter>
+<var name="${botaoSalvar}">cphContent_btnCadastrarPessoa</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:31.296" endtime="20230829 10:40:31.327"/>
+</kw>
+<msg timestamp="20230829 10:40:31.328" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:31.295" endtime="20230829 10:40:31.328"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoSalvar}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:31.329" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_btnCadastrarPessoa").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:31.328" endtime="20230829 10:40:31.360"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:31.365" endtime="20230829 10:40:32.491"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:31.361" endtime="20230829 10:40:32.492"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:32.492" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:32.492" endtime="20230829 10:40:32.492"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:31.328" endtime="20230829 10:40:32.492"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:31.328" endtime="20230829 10:40:32.492"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:31.295" endtime="20230829 10:40:32.492"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:31.295" endtime="20230829 10:40:32.492"/>
+</for>
+<status status="PASS" starttime="20230829 10:40:31.294" endtime="20230829 10:40:32.493"/>
+</kw>
+<kw name="Verificar se aparece o texto &quot;Cadastrar Pessoa&quot;" library="1-Principal" sourcename="Verificar se aparece o texto &quot;${texto}&quot;">
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>${texto}</arg>
+<arg>20</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" starttime="20230829 10:40:32.494" endtime="20230829 10:40:32.545"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:32.493" endtime="20230829 10:40:32.545"/>
+</kw>
+<kw name="Clicar em Salvar" library="1-Principal">
+<for flavor="IN">
+<var>${botaoSalvar}</var>
+<value>@{botoesSalvar}</value>
+<iter>
+<var name="${botaoSalvar}">cphContent_btnCadastrarPessoa</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:32.547" endtime="20230829 10:40:32.581"/>
+</kw>
+<msg timestamp="20230829 10:40:32.581" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:32.546" endtime="20230829 10:40:32.582"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoSalvar}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:32.584" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_btnCadastrarPessoa").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:32.583" endtime="20230829 10:40:32.606"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:32.607" endtime="20230829 10:40:33.618"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:32.606" endtime="20230829 10:40:33.618"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:33.620" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:33.619" endtime="20230829 10:40:33.621"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:32.582" endtime="20230829 10:40:33.621"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:32.582" endtime="20230829 10:40:33.622"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:32.546" endtime="20230829 10:40:33.622"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:32.546" endtime="20230829 10:40:33.622"/>
+</for>
+<status status="PASS" starttime="20230829 10:40:32.545" endtime="20230829 10:40:33.622"/>
+</kw>
+<kw name="Visualizar a mensagem: OS CAMPOS A SEGUIR SÃO DE PREENCHIMENTO OBRIGATÓRIO: DADOS PESSOAIS: NOME" library="CadastroPessoa">
+<kw name="Wait Until Page Contains Element" library="SeleniumLibrary">
+<arg>//div[@class='divConteudo'][contains(.,'Os campos a seguir são de preenchimento obrigatório:Dados Pessoais: Nome')]</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" starttime="20230829 10:40:33.623" endtime="20230829 10:40:33.640"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:33.623" endtime="20230829 10:40:33.640"/>
+</kw>
+<kw name="Clicar em OK no Modal" library="1-Principal">
+<for flavor="IN">
+<var>${botaoOkModal}</var>
+<value>@{botoesOkModal}</value>
+<iter>
+<var name="${botaoOkModal}">cphContent_Mensagem_Padrao_btnOk</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:33.642" endtime="20230829 10:40:33.668"/>
+</kw>
+<msg timestamp="20230829 10:40:33.669" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:33.642" endtime="20230829 10:40:33.669"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoOkModal}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:33.670" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_Mensagem_Padrao_btnOk").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:33.669" endtime="20230829 10:40:33.712"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:33.717" endtime="20230829 10:40:34.829"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:33.714" endtime="20230829 10:40:34.829"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:34.829" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:34.829" endtime="20230829 10:40:34.829"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:33.669" endtime="20230829 10:40:34.830"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:33.669" endtime="20230829 10:40:34.830"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:33.642" endtime="20230829 10:40:34.830"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:33.641" endtime="20230829 10:40:34.830"/>
+</for>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230829 10:40:36.831" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230829 10:40:34.830" endtime="20230829 10:40:36.831"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:33.641" endtime="20230829 10:40:36.832"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo Nome, inserir o nome &quot;Teste Cadastro Automação Negativo&quot;" library="CadastroPessoa">
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>cphContent_ucDadosPessoais_txtNomeCompleto</arg>
+<arg>Teste Cadastro Automação Negativo</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:40:36.837" level="INFO">Typing text 'Teste Cadastro Automação Negativo' into text field 'cphContent_ucDadosPessoais_txtNomeCompleto'.</msg>
+<status status="PASS" starttime="20230829 10:40:36.836" endtime="20230829 10:40:37.003"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:36.834" endtime="20230829 10:40:37.003"/>
+</kw>
+<kw name="Clicar em Salvar" library="1-Principal">
+<for flavor="IN">
+<var>${botaoSalvar}</var>
+<value>@{botoesSalvar}</value>
+<iter>
+<var name="${botaoSalvar}">cphContent_btnCadastrarPessoa</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:37.006" endtime="20230829 10:40:37.034"/>
+</kw>
+<msg timestamp="20230829 10:40:37.035" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:37.005" endtime="20230829 10:40:37.036"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoSalvar}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:37.039" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_btnCadastrarPessoa").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:37.037" endtime="20230829 10:40:37.061"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:37.062" endtime="20230829 10:40:37.973"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:37.062" endtime="20230829 10:40:37.974"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:37.974" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:37.974" endtime="20230829 10:40:37.974"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:37.036" endtime="20230829 10:40:37.974"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:37.036" endtime="20230829 10:40:37.974"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:37.005" endtime="20230829 10:40:37.974"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:37.005" endtime="20230829 10:40:37.974"/>
+</for>
+<status status="PASS" starttime="20230829 10:40:37.004" endtime="20230829 10:40:37.974"/>
+</kw>
+<kw name="Visualizar a mensagem: OS CAMPOS A SEGUIR SÃO DE PREENCHIMENTO OBRIGATÓRIO: DADOS PESSOAIS: SEXO" library="CadastroPessoa">
+<kw name="Wait Until Page Contains Element" library="SeleniumLibrary">
+<arg>//div[@class='divConteudo'][contains(.,'Os campos a seguir são de preenchimento obrigatório:Dados Pessoais: Sexo')]</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" starttime="20230829 10:40:37.976" endtime="20230829 10:40:37.992"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:37.975" endtime="20230829 10:40:37.993"/>
+</kw>
+<kw name="Clicar em OK no Modal" library="1-Principal">
+<for flavor="IN">
+<var>${botaoOkModal}</var>
+<value>@{botoesOkModal}</value>
+<iter>
+<var name="${botaoOkModal}">cphContent_Mensagem_Padrao_btnOk</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:37.995" endtime="20230829 10:40:38.020"/>
+</kw>
+<msg timestamp="20230829 10:40:38.020" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:37.994" endtime="20230829 10:40:38.020"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoOkModal}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:38.021" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_Mensagem_Padrao_btnOk").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:38.020" endtime="20230829 10:40:38.039"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:38.040" endtime="20230829 10:40:39.738"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:38.039" endtime="20230829 10:40:39.738"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:39.739" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:39.739" endtime="20230829 10:40:39.739"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:38.020" endtime="20230829 10:40:39.739"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:38.020" endtime="20230829 10:40:39.739"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:37.994" endtime="20230829 10:40:39.739"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:37.994" endtime="20230829 10:40:39.739"/>
+</for>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230829 10:40:41.740" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230829 10:40:39.740" endtime="20230829 10:40:41.740"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:37.993" endtime="20230829 10:40:41.740"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo Sexo, selecionar &quot;Masculino&quot;" library="CadastroPessoa">
+<kw name="Selecionar a option &quot;Masculino&quot; no select/dropdown &quot;cphContent_ucDadosPessoais_ddlSexo&quot;" library="1-Principal" sourcename="Selecionar a option &quot;${optionDropdown}&quot; no select/dropdown &quot;${selectId}&quot;">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$("#${selectId}").val($('option:contains("${optionDropdown}")').val()).trigger('chosen:updated');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:41.744" level="INFO">Executing JavaScript:
+$("#cphContent_ucDadosPessoais_ddlSexo").val($('option:contains("Masculino")').val()).trigger('chosen:updated');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:41.743" endtime="20230829 10:40:41.764"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$('#${selectId}').trigger('change');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:41.768" level="INFO">Executing JavaScript:
+$('#cphContent_ucDadosPessoais_ddlSexo').trigger('change');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:41.765" endtime="20230829 10:40:41.777"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:41.777" endtime="20230829 10:40:41.800"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:41.777" endtime="20230829 10:40:41.801"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:41.742" endtime="20230829 10:40:41.801"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:41.741" endtime="20230829 10:40:41.801"/>
+</kw>
+<kw name="Clicar em Salvar" library="1-Principal">
+<for flavor="IN">
+<var>${botaoSalvar}</var>
+<value>@{botoesSalvar}</value>
+<iter>
+<var name="${botaoSalvar}">cphContent_btnCadastrarPessoa</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:41.804" endtime="20230829 10:40:41.829"/>
+</kw>
+<msg timestamp="20230829 10:40:41.830" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:41.804" endtime="20230829 10:40:41.830"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoSalvar}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:41.830" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_btnCadastrarPessoa").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:41.830" endtime="20230829 10:40:41.859"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:41.864" endtime="20230829 10:40:43.045"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:41.860" endtime="20230829 10:40:43.046"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:43.047" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:43.046" endtime="20230829 10:40:43.047"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:41.830" endtime="20230829 10:40:43.047"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:41.830" endtime="20230829 10:40:43.047"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:41.803" endtime="20230829 10:40:43.047"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:41.802" endtime="20230829 10:40:43.047"/>
+</for>
+<status status="PASS" starttime="20230829 10:40:41.802" endtime="20230829 10:40:43.048"/>
+</kw>
+<kw name="Visualizar a mensagem: OS CAMPOS A SEGUIR SÃO DE PREENCHIMENTO OBRIGATÓRIO: DADOS PESSOAIS: DATA DE NASCIMENTO" library="CadastroPessoa">
+<kw name="Wait Until Page Contains Element" library="SeleniumLibrary">
+<arg>//div[@class='msg left'][contains(.,'Os campos a seguir são de preenchimento obrigatório:Dados Pessoais: Data de Nascimento')]</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" starttime="20230829 10:40:43.052" endtime="20230829 10:40:43.068"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:43.050" endtime="20230829 10:40:43.069"/>
+</kw>
+<kw name="Clicar em OK no Modal" library="1-Principal">
+<for flavor="IN">
+<var>${botaoOkModal}</var>
+<value>@{botoesOkModal}</value>
+<iter>
+<var name="${botaoOkModal}">cphContent_Mensagem_Padrao_btnOk</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:43.071" endtime="20230829 10:40:43.096"/>
+</kw>
+<msg timestamp="20230829 10:40:43.096" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:43.070" endtime="20230829 10:40:43.096"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoOkModal}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:43.097" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_Mensagem_Padrao_btnOk").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:43.096" endtime="20230829 10:40:43.118"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:43.119" endtime="20230829 10:40:44.537"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:43.118" endtime="20230829 10:40:44.538"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:44.538" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:44.538" endtime="20230829 10:40:44.538"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:43.096" endtime="20230829 10:40:44.538"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:43.096" endtime="20230829 10:40:44.538"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:43.070" endtime="20230829 10:40:44.538"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:43.070" endtime="20230829 10:40:44.538"/>
+</for>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230829 10:40:46.540" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230829 10:40:44.539" endtime="20230829 10:40:46.540"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:43.070" endtime="20230829 10:40:46.541"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo Data de Nascimento, inserir a data &quot;24/04/1993&quot;" library="CadastroPessoa">
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>txtDNasc</arg>
+<arg>24/04/1993</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:40:46.544" level="INFO">Typing text '24/04/1993' into text field 'txtDNasc'.</msg>
+<status status="PASS" starttime="20230829 10:40:46.543" endtime="20230829 10:40:46.712"/>
+</kw>
+<kw name="Fechar o modal de calendário" library="1-Principal">
+<kw name="Clicar no campo com Xpath &quot;//button[@type='button'][contains(.,'Fechar')]&quot;" library="1-Principal" sourcename="Clicar no campo com Xpath &quot;${xpathElemento}&quot;">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult = document.evaluate("${xpathElemento}", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:46.717" level="INFO">Executing JavaScript:
+xPathResult = document.evaluate("//button[@type='button'][contains(.,'Fechar')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:46.714" endtime="20230829 10:40:46.738"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult.singleNodeValue.click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:46.739" level="INFO">Executing JavaScript:
+xPathResult.singleNodeValue.click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:46.739" endtime="20230829 10:40:46.746"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:46.748" endtime="20230829 10:40:46.789"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:46.747" endtime="20230829 10:40:46.789"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:46.713" endtime="20230829 10:40:46.789"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:46.790" endtime="20230829 10:40:46.824"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:46.789" endtime="20230829 10:40:46.824"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:46.713" endtime="20230829 10:40:46.824"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:46.542" endtime="20230829 10:40:46.824"/>
+</kw>
+<kw name="Clicar em Salvar" library="1-Principal">
+<for flavor="IN">
+<var>${botaoSalvar}</var>
+<value>@{botoesSalvar}</value>
+<iter>
+<var name="${botaoSalvar}">cphContent_btnCadastrarPessoa</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:46.828" endtime="20230829 10:40:46.867"/>
+</kw>
+<msg timestamp="20230829 10:40:46.867" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:46.827" endtime="20230829 10:40:46.867"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoSalvar}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:46.872" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_btnCadastrarPessoa").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:46.870" endtime="20230829 10:40:46.936"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:46.937" endtime="20230829 10:40:48.280"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:46.937" endtime="20230829 10:40:48.281"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:48.284" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:48.282" endtime="20230829 10:40:48.284"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:46.868" endtime="20230829 10:40:48.284"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:46.868" endtime="20230829 10:40:48.284"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:46.826" endtime="20230829 10:40:48.284"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:46.826" endtime="20230829 10:40:48.284"/>
+</for>
+<status status="PASS" starttime="20230829 10:40:46.825" endtime="20230829 10:40:48.285"/>
+</kw>
+<kw name="Visualizar a mensagem: OS CAMPOS A SEGUIR SÃO DE PREENCHIMENTO OBRIGATÓRIO:DADOS PESSOAIS: NACIONALIDADE" library="CadastroPessoa">
+<kw name="Wait Until Page Contains Element" library="SeleniumLibrary">
+<arg>//div[@class='msg left'][contains(.,'Os campos a seguir são de preenchimento obrigatório:Dados Pessoais: Nacionalidade')]</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" starttime="20230829 10:40:48.286" endtime="20230829 10:40:48.302"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:48.285" endtime="20230829 10:40:48.303"/>
+</kw>
+<kw name="Clicar em OK no Modal" library="1-Principal">
+<for flavor="IN">
+<var>${botaoOkModal}</var>
+<value>@{botoesOkModal}</value>
+<iter>
+<var name="${botaoOkModal}">cphContent_Mensagem_Padrao_btnOk</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:48.305" endtime="20230829 10:40:48.329"/>
+</kw>
+<msg timestamp="20230829 10:40:48.329" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:48.305" endtime="20230829 10:40:48.329"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoOkModal}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:48.330" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_Mensagem_Padrao_btnOk").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:48.329" endtime="20230829 10:40:48.354"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:48.355" endtime="20230829 10:40:50.104"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:48.354" endtime="20230829 10:40:50.104"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:50.104" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:50.104" endtime="20230829 10:40:50.105"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:48.329" endtime="20230829 10:40:50.105"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:48.329" endtime="20230829 10:40:50.105"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:48.304" endtime="20230829 10:40:50.105"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:48.304" endtime="20230829 10:40:50.105"/>
+</for>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230829 10:40:52.106" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230829 10:40:50.105" endtime="20230829 10:40:52.106"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:48.303" endtime="20230829 10:40:52.106"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo Nacionalidade, selecionar &quot;Brasileira&quot;" library="CadastroPessoa">
+<kw name="Selecionar a option &quot;Brasileira&quot; no select/dropdown &quot;cphContent_ucDadosPessoais_ddlNacionalidade&quot;" library="1-Principal" sourcename="Selecionar a option &quot;${optionDropdown}&quot; no select/dropdown &quot;${selectId}&quot;">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$("#${selectId}").val($('option:contains("${optionDropdown}")').val()).trigger('chosen:updated');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:52.113" level="INFO">Executing JavaScript:
+$("#cphContent_ucDadosPessoais_ddlNacionalidade").val($('option:contains("Brasileira")').val()).trigger('chosen:updated');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:52.111" endtime="20230829 10:40:52.130"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$('#${selectId}').trigger('change');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:52.133" level="INFO">Executing JavaScript:
+$('#cphContent_ucDadosPessoais_ddlNacionalidade').trigger('change');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:52.130" endtime="20230829 10:40:52.152"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:52.153" endtime="20230829 10:40:53.202"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:52.153" endtime="20230829 10:40:53.202"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:52.110" endtime="20230829 10:40:53.202"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:52.109" endtime="20230829 10:40:53.202"/>
+</kw>
+<kw name="Clicar em Salvar" library="1-Principal">
+<for flavor="IN">
+<var>${botaoSalvar}</var>
+<value>@{botoesSalvar}</value>
+<iter>
+<var name="${botaoSalvar}">cphContent_btnCadastrarPessoa</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:53.204" endtime="20230829 10:40:53.227"/>
+</kw>
+<msg timestamp="20230829 10:40:53.227" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:53.204" endtime="20230829 10:40:53.227"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoSalvar}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:53.228" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_btnCadastrarPessoa").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:53.228" endtime="20230829 10:40:53.251"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:53.255" endtime="20230829 10:40:54.647"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:53.252" endtime="20230829 10:40:54.647"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:54.648" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:54.648" endtime="20230829 10:40:54.649"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:53.228" endtime="20230829 10:40:54.649"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:53.228" endtime="20230829 10:40:54.650"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:53.204" endtime="20230829 10:40:54.650"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:53.203" endtime="20230829 10:40:54.650"/>
+</for>
+<status status="PASS" starttime="20230829 10:40:53.203" endtime="20230829 10:40:54.650"/>
+</kw>
+<kw name="Visualizar a mensagem: OS CAMPOS A SEGUIR SÃO DE PREENCHIMENTO OBRIGATÓRIO:DADOS PESSOAIS: UF NASCIMENTO" library="CadastroPessoa">
+<kw name="Wait Until Page Contains Element" library="SeleniumLibrary">
+<arg>//div[@class='msg left'][contains(.,'Os campos a seguir são de preenchimento obrigatório:Dados Pessoais: UF Nascimento')]</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" starttime="20230829 10:40:54.651" endtime="20230829 10:40:54.664"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:54.651" endtime="20230829 10:40:54.665"/>
+</kw>
+<kw name="Clicar em OK no Modal" library="1-Principal">
+<for flavor="IN">
+<var>${botaoOkModal}</var>
+<value>@{botoesOkModal}</value>
+<iter>
+<var name="${botaoOkModal}">cphContent_Mensagem_Padrao_btnOk</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:54.669" endtime="20230829 10:40:54.705"/>
+</kw>
+<msg timestamp="20230829 10:40:54.705" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:54.668" endtime="20230829 10:40:54.705"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoOkModal}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:54.706" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_Mensagem_Padrao_btnOk").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:54.706" endtime="20230829 10:40:54.725"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:54.726" endtime="20230829 10:40:56.204"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:54.725" endtime="20230829 10:40:56.204"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:40:56.205" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:40:56.205" endtime="20230829 10:40:56.205"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:54.706" endtime="20230829 10:40:56.205"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:54.706" endtime="20230829 10:40:56.205"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:54.668" endtime="20230829 10:40:56.205"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:54.667" endtime="20230829 10:40:56.205"/>
+</for>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230829 10:40:58.207" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230829 10:40:56.205" endtime="20230829 10:40:58.207"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:54.667" endtime="20230829 10:40:58.208"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo UF Nascimento, selecionar &quot;SP&quot;" library="PessoaSecretaria">
+<kw name="Selecionar a option &quot;SP&quot; no select/dropdown &quot;cphContent_ucDadosPessoais_ddlUfNascimento&quot;" library="1-Principal" sourcename="Selecionar a option &quot;${optionDropdown}&quot; no select/dropdown &quot;${selectId}&quot;">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$("#${selectId}").val($('option:contains("${optionDropdown}")').val()).trigger('chosen:updated');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:58.214" level="INFO">Executing JavaScript:
+$("#cphContent_ucDadosPessoais_ddlUfNascimento").val($('option:contains("SP")').val()).trigger('chosen:updated');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:58.212" endtime="20230829 10:40:58.227"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$('#${selectId}').trigger('change');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:58.231" level="INFO">Executing JavaScript:
+$('#cphContent_ucDadosPessoais_ddlUfNascimento').trigger('change');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:58.228" endtime="20230829 10:40:58.248"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:58.251" endtime="20230829 10:40:59.656"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:58.250" endtime="20230829 10:40:59.656"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:58.211" endtime="20230829 10:40:59.656"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:58.209" endtime="20230829 10:40:59.657"/>
+</kw>
+<kw name="Clicar em Salvar" library="1-Principal">
+<for flavor="IN">
+<var>${botaoSalvar}</var>
+<value>@{botoesSalvar}</value>
+<iter>
+<var name="${botaoSalvar}">cphContent_btnCadastrarPessoa</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoSalvar}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:40:59.660" endtime="20230829 10:40:59.688"/>
+</kw>
+<msg timestamp="20230829 10:40:59.688" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:40:59.659" endtime="20230829 10:40:59.688"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoSalvar}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:40:59.689" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_btnCadastrarPessoa").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:40:59.688" endtime="20230829 10:40:59.711"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:40:59.714" endtime="20230829 10:41:02.493"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:59.711" endtime="20230829 10:41:02.494"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:41:02.494" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:41:02.494" endtime="20230829 10:41:02.494"/>
+</kw>
+<status status="PASS" starttime="20230829 10:40:59.688" endtime="20230829 10:41:02.494"/>
+</branch>
+<status status="PASS" starttime="20230829 10:40:59.688" endtime="20230829 10:41:02.494"/>
+</if>
+<status status="PASS" starttime="20230829 10:40:59.658" endtime="20230829 10:41:02.494"/>
+</iter>
+<status status="PASS" starttime="20230829 10:40:59.658" endtime="20230829 10:41:02.494"/>
+</for>
+<status status="PASS" starttime="20230829 10:40:59.658" endtime="20230829 10:41:02.495"/>
+</kw>
+<kw name="Visualizar a mensagem: OS CAMPOS A SEGUIR SÃO DE PREENCHIMENTO OBRIGATÓRIO:DADOS PESSOAIS: CIDADE DE NASCIMENTO" library="CadastroPessoa">
+<kw name="Wait Until Page Contains Element" library="SeleniumLibrary">
+<arg>//div[@class='msg left'][contains(.,'Os campos a seguir são de preenchimento obrigatório:Dados Pessoais: Cidade de Nascimento')]</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" starttime="20230829 10:41:02.496" endtime="20230829 10:41:02.513"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:02.495" endtime="20230829 10:41:02.513"/>
+</kw>
+<kw name="Clicar em OK no Modal" library="1-Principal">
+<for flavor="IN">
+<var>${botaoOkModal}</var>
+<value>@{botoesOkModal}</value>
+<iter>
+<var name="${botaoOkModal}">cphContent_Mensagem_Padrao_btnOk</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoOkModal}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:41:02.517" endtime="20230829 10:41:02.543"/>
+</kw>
+<msg timestamp="20230829 10:41:02.543" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:41:02.517" endtime="20230829 10:41:02.543"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoOkModal}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:02.544" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_Mensagem_Padrao_btnOk").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:02.543" endtime="20230829 10:41:02.563"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:02.564" endtime="20230829 10:41:03.522"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:02.563" endtime="20230829 10:41:03.523"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:41:03.523" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:41:03.523" endtime="20230829 10:41:03.523"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:02.543" endtime="20230829 10:41:03.523"/>
+</branch>
+<status status="PASS" starttime="20230829 10:41:02.543" endtime="20230829 10:41:03.523"/>
+</if>
+<status status="PASS" starttime="20230829 10:41:02.516" endtime="20230829 10:41:03.523"/>
+</iter>
+<status status="PASS" starttime="20230829 10:41:02.515" endtime="20230829 10:41:03.523"/>
+</for>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230829 10:41:05.525" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230829 10:41:03.524" endtime="20230829 10:41:05.525"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:02.514" endtime="20230829 10:41:05.526"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo Cidade de Nascimento, selecionar &quot;SAO PAULO&quot;" library="PessoaSecretaria">
+<kw name="Selecionar a option &quot;SAO PAULO&quot; no select/dropdown &quot;cphContent_ucDadosPessoais_ddlCidadeNasc&quot;" library="1-Principal" sourcename="Selecionar a option &quot;${optionDropdown}&quot; no select/dropdown &quot;${selectId}&quot;">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$("#${selectId}").val($('option:contains("${optionDropdown}")').val()).trigger('chosen:updated');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:05.534" level="INFO">Executing JavaScript:
+$("#cphContent_ucDadosPessoais_ddlCidadeNasc").val($('option:contains("SAO PAULO")').val()).trigger('chosen:updated');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:05.531" endtime="20230829 10:41:05.553"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$('#${selectId}').trigger('change');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:05.554" level="INFO">Executing JavaScript:
+$('#cphContent_ucDadosPessoais_ddlCidadeNasc').trigger('change');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:05.553" endtime="20230829 10:41:05.562"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:05.563" endtime="20230829 10:41:05.587"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:05.563" endtime="20230829 10:41:05.588"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:05.530" endtime="20230829 10:41:05.588"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:05.528" endtime="20230829 10:41:05.588"/>
+</kw>
+<kw name="No campo CPF, inserir um CPF válido" library="1-Principal">
+<kw name="Cpf" library="FakerLibrary">
+<var>${CPFPessoa}</var>
+<msg timestamp="20230829 10:41:05.589" level="INFO">${CPFPessoa} = 231.987.064-40</msg>
+<status status="PASS" starttime="20230829 10:41:05.589" endtime="20230829 10:41:05.589"/>
+</kw>
+<kw name="Set Suite Variable" library="BuiltIn">
+<arg>${CPFPessoa}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<msg timestamp="20230829 10:41:05.590" level="INFO">${CPFPessoa} = 231.987.064-40</msg>
+<status status="PASS" starttime="20230829 10:41:05.590" endtime="20230829 10:41:05.590"/>
+</kw>
+<kw name="Set Suite Variable" library="BuiltIn">
+<arg>${cpfFakeAluno}</arg>
+<arg>${CPFPessoa}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<msg timestamp="20230829 10:41:05.592" level="INFO">${cpfFakeAluno} = 231.987.064-40</msg>
+<status status="PASS" starttime="20230829 10:41:05.590" endtime="20230829 10:41:05.592"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${campoCPF}</arg>
+<arg>${CPFPessoa}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:41:05.592" level="INFO">Typing text '231.987.064-40' into text field 'cphContent_ucDocumentos_txtCpf'.</msg>
+<status status="PASS" starttime="20230829 10:41:05.592" endtime="20230829 10:41:05.830"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:05.589" endtime="20230829 10:41:05.831"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo CEP, inserir o CEP &quot;72911-096&quot;" library="PessoaSecretaria" sourcename="Em Cadastro de Pessoa, no campo CEP, inserir o CEP &quot;${CEP}&quot;">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${campoCEP}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:41:05.835" endtime="20230829 10:41:05.870"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${campoCEP}</arg>
+<arg>${CEP}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:41:05.871" level="INFO">Typing text '72911-096' into text field 'txtCep'.</msg>
+<status status="PASS" starttime="20230829 10:41:05.870" endtime="20230829 10:41:06.011"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:05.834" endtime="20230829 10:41:06.012"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo Número, inserir o número &quot;13&quot;" library="CadastroPessoa" sourcename="Em Cadastro de Pessoa, no campo Número, inserir o número &quot;${numeroCEP}&quot;">
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${campoNumeroCEP}</arg>
+<arg>${numeroCEP}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:41:06.013" level="INFO">Typing text '13' into text field 'cphContent_ucEnderecos_txtNumero'.</msg>
+<status status="PASS" starttime="20230829 10:41:06.013" endtime="20230829 10:41:06.196"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230829 10:41:08.197" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230829 10:41:06.196" endtime="20230829 10:41:08.197"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:08.199" endtime="20230829 10:41:08.231"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:08.198" endtime="20230829 10:41:08.231"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${campoNumeroCEP}</arg>
+<arg>${numeroCEP}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:41:08.234" level="INFO">Typing text '13' into text field 'cphContent_ucEnderecos_txtNumero'.</msg>
+<status status="PASS" starttime="20230829 10:41:08.233" endtime="20230829 10:41:08.328"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:06.012" endtime="20230829 10:41:08.328"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo Zona, selecionar &quot;Urbana&quot;" library="CadastroPessoa">
+<kw name="Selecionar a option &quot;Urbana&quot; no select/dropdown &quot;cphContent_ucEnderecos_ddlZona&quot;" library="1-Principal" sourcename="Selecionar a option &quot;${optionDropdown}&quot; no select/dropdown &quot;${selectId}&quot;">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$("#${selectId}").val($('option:contains("${optionDropdown}")').val()).trigger('chosen:updated');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:08.330" level="INFO">Executing JavaScript:
+$("#cphContent_ucEnderecos_ddlZona").val($('option:contains("Urbana")').val()).trigger('chosen:updated');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:08.330" endtime="20230829 10:41:08.351"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$('#${selectId}').trigger('change');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:08.352" level="INFO">Executing JavaScript:
+$('#cphContent_ucEnderecos_ddlZona').trigger('change');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:08.352" endtime="20230829 10:41:08.362"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:08.362" endtime="20230829 10:41:08.394"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:08.362" endtime="20230829 10:41:08.394"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:08.329" endtime="20230829 10:41:08.394"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:08.329" endtime="20230829 10:41:08.394"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo Localização difereciada, clicar em &quot;Área de Assentamento&quot;" library="CadastroPessoa">
+<kw name="Selecionar a option &quot;Área de Assentamento&quot; no select/dropdown &quot;cphContent_ucEnderecos_ddlLocalizacaoDiferenciadaResidencial&quot;" library="1-Principal" sourcename="Selecionar a option &quot;${optionDropdown}&quot; no select/dropdown &quot;${selectId}&quot;">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$("#${selectId}").val($('option:contains("${optionDropdown}")').val()).trigger('chosen:updated');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:08.397" level="INFO">Executing JavaScript:
+$("#cphContent_ucEnderecos_ddlLocalizacaoDiferenciadaResidencial").val($('option:contains("Área de Assentamento")').val()).trigger('chosen:updated');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:08.396" endtime="20230829 10:41:08.417"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$('#${selectId}').trigger('change');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:08.419" level="INFO">Executing JavaScript:
+$('#cphContent_ucEnderecos_ddlLocalizacaoDiferenciadaResidencial').trigger('change');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:08.417" endtime="20230829 10:41:08.428"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:08.429" endtime="20230829 10:41:08.461"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:08.429" endtime="20230829 10:41:08.461"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:08.395" endtime="20230829 10:41:08.461"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:08.395" endtime="20230829 10:41:08.461"/>
+</kw>
+<kw name="Clicar em Incluir" library="1-Principal">
+<for flavor="IN">
+<var>${botaoIncluir}</var>
+<value>@{botoesIncluir}</value>
+<iter>
+<var name="${botaoIncluir}">cphContent_ucEnderecos_btnIncluirResidencial</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoIncluir}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoIncluir}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:41:08.463" endtime="20230829 10:41:08.504"/>
+</kw>
+<msg timestamp="20230829 10:41:08.504" level="INFO">${encontrarBotaoCorreto} = True</msg>
+<status status="PASS" starttime="20230829 10:41:08.463" endtime="20230829 10:41:08.504"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoIncluir}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:08.507" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_ucEnderecos_btnIncluirResidencial").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:08.506" endtime="20230829 10:41:08.530"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:08.535" endtime="20230829 10:41:10.038"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:08.532" endtime="20230829 10:41:10.038"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<msg timestamp="20230829 10:41:10.039" level="INFO">Exiting for loop altogether.</msg>
+<status status="PASS" starttime="20230829 10:41:10.039" endtime="20230829 10:41:10.039"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:08.505" endtime="20230829 10:41:10.039"/>
+</branch>
+<status status="PASS" starttime="20230829 10:41:08.505" endtime="20230829 10:41:10.039"/>
+</if>
+<status status="PASS" starttime="20230829 10:41:08.463" endtime="20230829 10:41:10.039"/>
+</iter>
+<status status="PASS" starttime="20230829 10:41:08.462" endtime="20230829 10:41:10.039"/>
+</for>
+<status status="PASS" starttime="20230829 10:41:08.462" endtime="20230829 10:41:10.039"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo Contatos, em Tipo, selecionar &quot;Celular&quot;" library="CadastroPessoa" sourcename="Em Cadastro de Pessoa, no campo Contatos, em Tipo, selecionar &quot;${CampoCelular}&quot;">
+<kw name="Selecionar a option &quot;${CampoCelular}&quot; no select/dropdown &quot;cphContent_ucContato_ddlTipoTel&quot;" library="1-Principal" sourcename="Selecionar a option &quot;${optionDropdown}&quot; no select/dropdown &quot;${selectId}&quot;">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$("#${selectId}").val($('option:contains("${optionDropdown}")').val()).trigger('chosen:updated');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:10.042" level="INFO">Executing JavaScript:
+$("#cphContent_ucContato_ddlTipoTel").val($('option:contains("Celular")').val()).trigger('chosen:updated');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:10.041" endtime="20230829 10:41:10.058"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>$('#${selectId}').trigger('change');</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:10.059" level="INFO">Executing JavaScript:
+$('#cphContent_ucContato_ddlTipoTel').trigger('change');
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:10.058" endtime="20230829 10:41:10.075"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:10.076" endtime="20230829 10:41:11.930"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:10.075" endtime="20230829 10:41:11.930"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:10.040" endtime="20230829 10:41:11.930"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:10.040" endtime="20230829 10:41:11.931"/>
+</kw>
+<kw name="Em Cadastro de Pessoa,no campo Contatos, em DDD*, inserir &quot;11&quot;" library="CadastroPessoa">
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>cphContent_ucContato_txtDdd</arg>
+<arg>11</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:41:11.935" level="INFO">Typing text '11' into text field 'cphContent_ucContato_txtDdd'.</msg>
+<status status="PASS" starttime="20230829 10:41:11.934" endtime="20230829 10:41:12.060"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230829 10:41:14.062" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230829 10:41:12.062" endtime="20230829 10:41:14.062"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:11.933" endtime="20230829 10:41:14.062"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, no campo Contatos, em Telefone*, inserir &quot;987654321&quot;" library="CadastroPessoa">
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>cphContent_ucContato_txtTelefone</arg>
+<arg>987654321</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:41:14.064" level="INFO">Typing text '987654321' into text field 'cphContent_ucContato_txtTelefone'.</msg>
+<status status="PASS" starttime="20230829 10:41:14.063" endtime="20230829 10:41:14.234"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20230829 10:41:16.236" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20230829 10:41:14.234" endtime="20230829 10:41:16.236"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:14.062" endtime="20230829 10:41:16.237"/>
+</kw>
+<kw name="Clicar em Adicionar" library="1-Principal">
+<for flavor="IN">
+<var>${botaoAdicionar}</var>
+<value>@{botoesAdicionar}</value>
+<iter>
+<var name="${botaoAdicionar}">cphContent_btnAdd</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoAdicionar}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoAdicionar}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<msg timestamp="20230829 10:41:17.489" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-36.png"&gt;&lt;img src="selenium-screenshot-36.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20230829 10:41:17.491" level="FAIL">Element 'cphContent_btnAdd' not visible after 1 second.</msg>
+<status status="FAIL" starttime="20230829 10:41:16.242" endtime="20230829 10:41:17.495"/>
+</kw>
+<msg timestamp="20230829 10:41:17.495" level="INFO">${encontrarBotaoCorreto} = False</msg>
+<status status="PASS" starttime="20230829 10:41:16.241" endtime="20230829 10:41:17.495"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoAdicionar}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:41:17.495" endtime="20230829 10:41:17.497"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<status status="NOT RUN" starttime="20230829 10:41:17.497" endtime="20230829 10:41:17.497"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" starttime="20230829 10:41:17.497" endtime="20230829 10:41:17.498"/>
+</kw>
+<status status="NOT RUN" starttime="20230829 10:41:17.495" endtime="20230829 10:41:17.498"/>
+</branch>
+<status status="PASS" starttime="20230829 10:41:17.495" endtime="20230829 10:41:17.498"/>
+</if>
+<status status="PASS" starttime="20230829 10:41:16.240" endtime="20230829 10:41:17.498"/>
+</iter>
+<iter>
+<var name="${botaoAdicionar}">cphContent_btnAdicionar</var>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${encontrarBotaoCorreto}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${botaoAdicionar}</arg>
+<arg>1</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${botaoAdicionar}</arg>
+<arg>1</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<msg timestamp="20230829 10:41:18.722" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-37.png"&gt;&lt;img src="selenium-screenshot-37.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20230829 10:41:18.722" level="FAIL">Element 'cphContent_btnAdicionar' not visible after 1 second.</msg>
+<status status="FAIL" starttime="20230829 10:41:17.500" endtime="20230829 10:41:18.723"/>
+</kw>
+<msg timestamp="20230829 10:41:18.724" level="INFO">${encontrarBotaoCorreto} = False</msg>
+<status status="PASS" starttime="20230829 10:41:17.499" endtime="20230829 10:41:18.724"/>
+</kw>
+<if>
+<branch type="IF" condition="${encontrarBotaoCorreto}">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("${botaoAdicionar}").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" starttime="20230829 10:41:18.725" endtime="20230829 10:41:18.725"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<status status="NOT RUN" starttime="20230829 10:41:18.725" endtime="20230829 10:41:18.725"/>
+</kw>
+<kw name="Exit For Loop" library="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" starttime="20230829 10:41:18.725" endtime="20230829 10:41:18.726"/>
+</kw>
+<status status="NOT RUN" starttime="20230829 10:41:18.724" endtime="20230829 10:41:18.726"/>
+</branch>
+<status status="PASS" starttime="20230829 10:41:18.724" endtime="20230829 10:41:18.726"/>
+</if>
+<status status="PASS" starttime="20230829 10:41:17.499" endtime="20230829 10:41:18.726"/>
+</iter>
+<status status="PASS" starttime="20230829 10:41:16.239" endtime="20230829 10:41:18.726"/>
+</for>
+<status status="PASS" starttime="20230829 10:41:16.238" endtime="20230829 10:41:18.726"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, em Vínculos de Parentesco, inserir o Nome &quot;Teste&quot;" library="CadastroPessoa">
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>cphContent_ucVinculos_PesquisarPessoaParente_txtNome</arg>
+<arg>"Teste"</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:41:18.728" level="INFO">Typing text '"Teste"' into text field 'cphContent_ucVinculos_PesquisarPessoaParente_txtNome'.</msg>
+<status status="PASS" starttime="20230829 10:41:18.728" endtime="20230829 10:41:18.859"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:18.727" endtime="20230829 10:41:18.859"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, em Vínculos de Parentesco, inserir a Data de Nascimento &quot;01/05/1966&quot;" library="PessoaSecretaria" sourcename="Em Cadastro de Pessoa, em Vínculos de Parentesco, inserir a Data de Nascimento &quot;${nascimentoParentesco}&quot;">
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>cphContent_ucVinculos_PesquisarPessoaParente_txtDNasc</arg>
+<arg>${nascimentoParentesco}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20230829 10:41:18.861" level="INFO">Typing text '01/05/1966' into text field 'cphContent_ucVinculos_PesquisarPessoaParente_txtDNasc'.</msg>
+<status status="PASS" starttime="20230829 10:41:18.861" endtime="20230829 10:41:19.040"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:18.860" endtime="20230829 10:41:19.040"/>
+</kw>
+<kw name="Fechar o modal de calendário" library="1-Principal">
+<kw name="Clicar no campo com Xpath &quot;//button[@type='button'][contains(.,'Fechar')]&quot;" library="1-Principal" sourcename="Clicar no campo com Xpath &quot;${xpathElemento}&quot;">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult = document.evaluate("${xpathElemento}", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:19.044" level="INFO">Executing JavaScript:
+xPathResult = document.evaluate("//button[@type='button'][contains(.,'Fechar')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null);
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:19.043" endtime="20230829 10:41:19.058"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>xPathResult.singleNodeValue.click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:19.059" level="INFO">Executing JavaScript:
+xPathResult.singleNodeValue.click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:19.058" endtime="20230829 10:41:19.073"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:19.074" endtime="20230829 10:41:19.117"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:19.073" endtime="20230829 10:41:19.118"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:19.043" endtime="20230829 10:41:19.120"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:19.121" endtime="20230829 10:41:19.159"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:19.120" endtime="20230829 10:41:19.159"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:19.042" endtime="20230829 10:41:19.159"/>
+</kw>
+<kw name="Em Cadastro de Pessoa, em Vínculos de Parentesco, clicar em Pesquisar" library="PessoaSecretaria">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("cphContent_ucVinculos_PesquisarPessoaParente_btnPesquisa").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:19.162" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_ucVinculos_PesquisarPessoaParente_btnPesquisa").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:19.161" endtime="20230829 10:41:19.195"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:19.196" endtime="20230829 10:41:20.373"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:19.195" endtime="20230829 10:41:20.374"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:19.160" endtime="20230829 10:41:20.374"/>
+</kw>
+<kw name="Em Cadastro Rapido de Pessoa, clicar em Sim no Modal" library="PessoaSecretaria">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>cphContent_ucVinculos_PesquisarPessoaParente_MensagemPadrao_btnSim</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20230829 10:41:20.375" endtime="20230829 10:41:20.404"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.getElementById("cphContent_ucVinculos_PesquisarPessoaParente_MensagemPadrao_btnSim").click();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20230829 10:41:20.404" level="INFO">Executing JavaScript:
+document.getElementById("cphContent_ucVinculos_PesquisarPessoaParente_MensagemPadrao_btnSim").click();
+Without any arguments.</msg>
+<status status="PASS" starttime="20230829 10:41:20.404" endtime="20230829 10:41:20.424"/>
+</kw>
+<kw name="Aguardar tela de carregamento" library="1-Principal">
+<kw name="Wait Until Element Is Not Visible" library="SeleniumLibrary">
+<arg>class=carregando</arg>
+<arg>300</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" starttime="20230829 10:41:20.426" endtime="20230829 10:41:21.605"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:20.424" endtime="20230829 10:41:21.606"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:20.375" endtime="20230829 10:41:21.606"/>
+</kw>
+<kw name="Em Cadastro Rapido de Pessoa, em Nome, inserir um nome aleatório">
+<msg timestamp="20230829 10:41:21.607" level="FAIL">Multiple keywords with name 'Em Cadastro Rapido de Pessoa, em Nome, inserir um nome aleatório' found. Give the full name of the keyword you want to use:
+    CadastroPessoa.Em Cadastro Rapido de Pessoa, em Nome, inserir um nome aleatório
+    PessoaSecretaria.Em Cadastro Rapido de Pessoa, em Nome, inserir um nome aleatório</msg>
+<status status="FAIL" starttime="20230829 10:41:21.606" endtime="20230829 10:41:21.608"/>
+</kw>
+<kw name="Em Cadastro Rapido de Pessoa, em Data de Nascimento, inserir &quot;01/05/1996&quot;">
+<status status="NOT RUN" starttime="20230829 10:41:21.609" endtime="20230829 10:41:21.609"/>
+</kw>
+<kw name="Fechar o modal de calendário" library="1-Principal">
+<status status="NOT RUN" starttime="20230829 10:41:21.610" endtime="20230829 10:41:21.610"/>
+</kw>
+<kw name="Em Cadastro Rapido de Pessoa, em Sexo, selecionar &quot;Masculino&quot;">
+<status status="NOT RUN" starttime="20230829 10:41:21.611" endtime="20230829 10:41:21.611"/>
+</kw>
+<kw name="Em Cadastro Rapido de Pessoa, em CPF, inserir um CPF válido">
+<status status="NOT RUN" starttime="20230829 10:41:21.611" endtime="20230829 10:41:21.611"/>
+</kw>
+<kw name="Em Cadastro Rapido de Pessoa, clicar em Salvar">
+<status status="NOT RUN" starttime="20230829 10:41:21.612" endtime="20230829 10:41:21.612"/>
+</kw>
+<kw name="Visualizar a mensagem: &quot;Cadastro efetuado com sucesso.&quot;" library="1-Principal" sourcename="Visualizar a mensagem: &quot;${mensagem}&quot;">
+<status status="NOT RUN" starttime="20230829 10:41:21.612" endtime="20230829 10:41:21.613"/>
+</kw>
+<kw name="Clicar em OK no Modal" library="1-Principal">
+<status status="NOT RUN" starttime="20230829 10:41:21.613" endtime="20230829 10:41:21.613"/>
+</kw>
+<kw name="Clicar em Salvar" library="1-Principal">
+<status status="NOT RUN" starttime="20230829 10:41:21.614" endtime="20230829 10:41:21.614"/>
+</kw>
+<kw name="Fechar o navegador" library="1-Principal" type="TEARDOWN">
+<kw name="Capture Page Screenshot" library="SeleniumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20230829 10:41:21.761" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-38.png"&gt;&lt;img src="selenium-screenshot-38.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20230829 10:41:21.616" endtime="20230829 10:41:21.762"/>
+</kw>
+<kw name="Close Browser" library="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20230829 10:41:21.762" endtime="20230829 10:41:23.977"/>
+</kw>
+<status status="PASS" starttime="20230829 10:41:21.616" endtime="20230829 10:41:23.978"/>
+</kw>
+<doc>Esse teste verifica se é possível Cadastrar uma Pessoa</doc>
+<tag>Cadastrar uma Pessoa | Fluxo Negativo</tag>
+<status status="FAIL" starttime="20230829 10:40:06.575" endtime="20230829 10:41:23.980">Multiple keywords with name 'Em Cadastro Rapido de Pessoa, em Nome, inserir um nome aleatório' found. Give the full name of the keyword you want to use:
+    CadastroPessoa.Em Cadastro Rapido de Pessoa, em Nome, inserir um nome aleatório
+    PessoaSecretaria.Em Cadastro Rapido de Pessoa, em Nome, inserir um nome aleatório</status>
+</test>
+<doc>Esse teste verifica se é possível efetuar login no Gier</doc>
+<status status="FAIL" starttime="20230829 10:40:05.559" endtime="20230829 10:41:23.985"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">Cadastrar uma Pessoa | Fluxo Negativo</stat>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="TesteDeVersaoNegativo">TesteDeVersaoNegativo</stat>
+</suite>
+</statistics>
+<errors>
+<msg timestamp="20230829 10:40:06.570" level="ERROR">Error in file 'c:\Users\sheila.miranda\Documents\GitHub\robot-framework-gier\AutomacaoWebGier-RDN\AutomacaoWebGier-RDN\3-TestesFluxoBasico\TesteDeVersaoNegativo.robot' on line 10: Resource file '..\2-PageElements\FluxosAlternativos\Pessoa\ConsultaPessoa.robot' does not exist.</msg>
+</errors>
+</robot>
